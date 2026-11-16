@@ -6,7 +6,7 @@ const Type = () => {
         <Typewriter
           options={{
             strings: [
-              "Computer Science Student",
+              "Computer Science Graduate",
               "Committed Open Source Contributor",
               "Effective Problem Solver"
             ],

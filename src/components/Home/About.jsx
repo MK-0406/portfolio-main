@@ -24,7 +24,7 @@ const About = () => {
                  and I'm from <span className="yellow"> Kampar, Perak.</span>
                 <br />
                 <br />
-                I am studying Bachelor's degree of Computer Science (Honours) at Universiti Tunku Abdul Rahman.
+                I graduated with a Bachelor's degree of Computer Science (Honours) at Universiti Tunku Abdul Rahman.
                 {/* I recently graduated with a Bachelor's degree in Computer Science and Engineering in 2021. */}
                 <br />
                 <br />

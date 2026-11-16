@@ -126,7 +126,7 @@ const projects = [
   {
     images: [mymoney1, mymoney2, mymoney3],
     isBlog: false,
-    title: "Income and Expense Tracking (MyMoney)",
+    title: "Income and Expense Tracking Application (MyMoney)",
     description:
       "A finance tracker built to track users income, expenses, and account transfers.",
     skills: "Flutter, Firebase",
