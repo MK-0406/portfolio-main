@@ -58,6 +58,9 @@ import memorise3 from "../assets/projects/memorise-3.png";
 import memorise4 from "../assets/projects/memorise-4.png";
 import memorise5 from "../assets/projects/memorise-5.png";
 import memorise6 from "../assets/projects/memorise-6.png";
+import mymoney1 from "../assets/projects/mymoney-1.jpg"
+import mymoney2 from "../assets/projects/mymoney-2.jpg"
+import mymoney3 from "../assets/projects/mymoney-3.jpg"
 import navigation1 from "../assets/projects/navigation-1.png";
 import navigation2 from "../assets/projects/navigation-2.png";
 import navigation3 from "../assets/projects/navigation-3.png";
@@ -119,6 +122,15 @@ const projects = [
     skills: "React, AWS",
     ghLink: "https://github.com/MK-0406/university-student-attendance-system-using-face-recognition.git",
     demoLink: "https://main.d3savsd531obwl.amplifyapp.com"
+  },
+  {
+    images: [mymoney1, mymoney2, mymoney3],
+    isBlog: false,
+    title: "Income and Expense Tracking (MyMoney)",
+    description:
+      "A finance tracker built to track users income, expenses, and account transfers.",
+    skills: "Flutter, Firebase",
+    ghLink: "https://github.com/MK-0406/MyMoney.git",
   },
   {
     imgPath: snapaiMac,
